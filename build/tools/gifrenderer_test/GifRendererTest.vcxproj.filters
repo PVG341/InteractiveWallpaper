@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\This PC\Documents\Projects\ChibiAnimator\tools\gifrenderer_test\GifRendererTest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\This PC\Documents\Projects\ChibiAnimator\tools\gifrenderer_test\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{EAE3DB0B-EF25-30E8-893D-002A2B87CB1E}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,596 @@
+{
+	"configurations" : 
+	[
+		{
+			"abstractTargets" : [],
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					"jsonFile" : "directory-.-Debug-f040eec181a89de70dbe.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						4
+					]
+				},
+				{
+					"build" : "core",
+					"jsonFile" : "directory-core-Debug-1ad3911b0ac54a65c4e2.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "core"
+				},
+				{
+					"build" : "tools/workerw_test",
+					"jsonFile" : "directory-tools.workerw_test-Debug-b879d4008158f7e1a673.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "tools/workerw_test",
+					"targetIndexes" : 
+					[
+						3
+					]
+				},
+				{
+					"build" : "tools/gifrenderer_test",
+					"jsonFile" : "directory-tools.gifrenderer_test-Debug-d40d5458b1c646750c5e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "tools/gifrenderer_test",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"build" : "tools/inputhook_test",
+					"jsonFile" : "directory-tools.inputhook_test-Debug-2e1fdfd813361dbbfde4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "tools/inputhook_test",
+					"targetIndexes" : 
+					[
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					],
+					"name" : "WallpaperEngine",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ALL_BUILD-Debug-d3857719b054beeb15a2.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "GifRendererTest::@108b5143b99148ee967c",
+					"jsonFile" : "target-GifRendererTest-Debug-334b660da27411b1faef.json",
+					"name" : "GifRendererTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "InputHookTest::@dfa437e48038d8f05e6b",
+					"jsonFile" : "target-InputHookTest-Debug-3ba8b75945143acf7082.json",
+					"name" : "InputHookTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "WorkerWTest::@fecbe683f922f4aea7b4",
+					"jsonFile" : "target-WorkerWTest-Debug-bc67cfd7b9151451d103.json",
+					"name" : "WorkerWTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ZERO_CHECK-Debug-03e33e48dbf2e0b72048.json",
+					"name" : "ZERO_CHECK",
+					"projectIndex" : 0
+				}
+			]
+		},
+		{
+			"abstractTargets" : [],
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					"jsonFile" : "directory-.-Release-f040eec181a89de70dbe.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						4
+					]
+				},
+				{
+					"build" : "core",
+					"jsonFile" : "directory-core-Release-1ad3911b0ac54a65c4e2.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "core"
+				},
+				{
+					"build" : "tools/workerw_test",
+					"jsonFile" : "directory-tools.workerw_test-Release-b879d4008158f7e1a673.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "tools/workerw_test",
+					"targetIndexes" : 
+					[
+						3
+					]
+				},
+				{
+					"build" : "tools/gifrenderer_test",
+					"jsonFile" : "directory-tools.gifrenderer_test-Release-d40d5458b1c646750c5e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "tools/gifrenderer_test",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"build" : "tools/inputhook_test",
+					"jsonFile" : "directory-tools.inputhook_test-Release-2e1fdfd813361dbbfde4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "tools/inputhook_test",
+					"targetIndexes" : 
+					[
+						2
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					],
+					"name" : "WallpaperEngine",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ALL_BUILD-Release-d3857719b054beeb15a2.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "GifRendererTest::@108b5143b99148ee967c",
+					"jsonFile" : "target-GifRendererTest-Release-78061b628f23f69bf9de.json",
+					"name" : "GifRendererTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "InputHookTest::@dfa437e48038d8f05e6b",
+					"jsonFile" : "target-InputHookTest-Release-f7690359a62605fc21cd.json",
+					"name" : "InputHookTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "WorkerWTest::@fecbe683f922f4aea7b4",
+					"jsonFile" : "target-WorkerWTest-Release-57b6e0e7fc78d3a770f0.json",
+					"name" : "WorkerWTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ZERO_CHECK-Release-03e33e48dbf2e0b72048.json",
+					"name" : "ZERO_CHECK",
+					"projectIndex" : 0
+				}
+			]
+		},
+		{
+			"abstractTargets" : [],
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					"jsonFile" : "directory-.-MinSizeRel-f040eec181a89de70dbe.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						4
+					]
+				},
+				{
+					"build" : "core",
+					"jsonFile" : "directory-core-MinSizeRel-1ad3911b0ac54a65c4e2.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "core"
+				},
+				{
+					"build" : "tools/workerw_test",
+					"jsonFile" : "directory-tools.workerw_test-MinSizeRel-b879d4008158f7e1a673.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "tools/workerw_test",
+					"targetIndexes" : 
+					[
+						3
+					]
+				},
+				{
+					"build" : "tools/gifrenderer_test",
+					"jsonFile" : "directory-tools.gifrenderer_test-MinSizeRel-d40d5458b1c646750c5e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "tools/gifrenderer_test",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"build" : "tools/inputhook_test",
+					"jsonFile" : "directory-tools.inputhook_test-MinSizeRel-2e1fdfd813361dbbfde4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "tools/inputhook_test",
+					"targetIndexes" : 
+					[
+						2
+					]
+				}
+			],
+			"name" : "MinSizeRel",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					],
+					"name" : "WallpaperEngine",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ALL_BUILD-MinSizeRel-d3857719b054beeb15a2.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "GifRendererTest::@108b5143b99148ee967c",
+					"jsonFile" : "target-GifRendererTest-MinSizeRel-d9001d73a04b08678d2d.json",
+					"name" : "GifRendererTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "InputHookTest::@dfa437e48038d8f05e6b",
+					"jsonFile" : "target-InputHookTest-MinSizeRel-3c60a281bbbe3fe2b156.json",
+					"name" : "InputHookTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "WorkerWTest::@fecbe683f922f4aea7b4",
+					"jsonFile" : "target-WorkerWTest-MinSizeRel-b0f809f1d990f7895b2a.json",
+					"name" : "WorkerWTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ZERO_CHECK-MinSizeRel-03e33e48dbf2e0b72048.json",
+					"name" : "ZERO_CHECK",
+					"projectIndex" : 0
+				}
+			]
+		},
+		{
+			"abstractTargets" : [],
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					"jsonFile" : "directory-.-RelWithDebInfo-f040eec181a89de70dbe.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						4
+					]
+				},
+				{
+					"build" : "core",
+					"jsonFile" : "directory-core-RelWithDebInfo-1ad3911b0ac54a65c4e2.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "core"
+				},
+				{
+					"build" : "tools/workerw_test",
+					"jsonFile" : "directory-tools.workerw_test-RelWithDebInfo-b879d4008158f7e1a673.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "tools/workerw_test",
+					"targetIndexes" : 
+					[
+						3
+					]
+				},
+				{
+					"build" : "tools/gifrenderer_test",
+					"jsonFile" : "directory-tools.gifrenderer_test-RelWithDebInfo-d40d5458b1c646750c5e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "tools/gifrenderer_test",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"build" : "tools/inputhook_test",
+					"jsonFile" : "directory-tools.inputhook_test-RelWithDebInfo-2e1fdfd813361dbbfde4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "tools/inputhook_test",
+					"targetIndexes" : 
+					[
+						2
+					]
+				}
+			],
+			"name" : "RelWithDebInfo",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					],
+					"name" : "WallpaperEngine",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ALL_BUILD-RelWithDebInfo-d3857719b054beeb15a2.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "GifRendererTest::@108b5143b99148ee967c",
+					"jsonFile" : "target-GifRendererTest-RelWithDebInfo-9aef7c52f015857a5229.json",
+					"name" : "GifRendererTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "InputHookTest::@dfa437e48038d8f05e6b",
+					"jsonFile" : "target-InputHookTest-RelWithDebInfo-3835010cd19f120b4563.json",
+					"name" : "InputHookTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "WorkerWTest::@fecbe683f922f4aea7b4",
+					"jsonFile" : "target-WorkerWTest-RelWithDebInfo-2c5aa4571b8a69475c69.json",
+					"name" : "WorkerWTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ZERO_CHECK-RelWithDebInfo-03e33e48dbf2e0b72048.json",
+					"name" : "ZERO_CHECK",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/This PC/Documents/Projects/ChibiAnimator/build",
+		"source" : "D:/This PC/Documents/Projects/ChibiAnimator"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 10
+	}
+}

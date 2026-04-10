@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>WallpaperShell</AssemblyName>
+    <RootNamespace>WallpaperShell</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Platforms>x64</Platforms>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>false</SelfContained>
+  </PropertyGroup>
+
+  <!-- Copy WallpaperCore.dll vào output directory -->
+  <ItemGroup>
+    <Content Include="..\shell\bin\Debug\WallpaperCore.dll"
+             Condition="Exists('..\shell\bin\Debug\WallpaperCore.dll')">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <Link>WallpaperCore.dll</Link>
+    </Content>
+  </ItemGroup>
+
+</Project>

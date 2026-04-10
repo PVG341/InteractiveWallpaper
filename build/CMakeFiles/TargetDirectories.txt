@@ -1,0 +1,5 @@
+D:/This PC/Documents/Projects/ChibiAnimator/build/CMakeFiles/ALL_BUILD.dir
+D:/This PC/Documents/Projects/ChibiAnimator/build/CMakeFiles/ZERO_CHECK.dir
+D:/This PC/Documents/Projects/ChibiAnimator/build/tools/workerw_test/CMakeFiles/WorkerWTest.dir
+D:/This PC/Documents/Projects/ChibiAnimator/build/tools/gifrenderer_test/CMakeFiles/GifRendererTest.dir
+D:/This PC/Documents/Projects/ChibiAnimator/build/tools/inputhook_test/CMakeFiles/InputHookTest.dir

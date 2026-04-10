@@ -1,0 +1,212 @@
+<Window x:Class="WallpaperShell.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="WallpaperEngine — Settings"
+        Width="500" Height="580"
+        MinWidth="460" MinHeight="520"
+        ResizeMode="CanMinimize"
+        WindowStartupLocation="CenterScreen"
+        Closing="OnWindowClosing">
+
+    <Window.Resources>
+        <!-- Card style -->
+        <Style x:Key="Card" TargetType="Border">
+            <Setter Property="Background"       Value="#F8F8FA"/>
+            <Setter Property="BorderBrush"      Value="#E0E0E8"/>
+            <Setter Property="BorderThickness"  Value="1"/>
+            <Setter Property="CornerRadius"     Value="8"/>
+            <Setter Property="Padding"          Value="14,10"/>
+            <Setter Property="Margin"           Value="0,0,0,10"/>
+        </Style>
+
+        <!-- Section header -->
+        <Style x:Key="SectionHeader" TargetType="TextBlock">
+            <Setter Property="FontSize"         Value="12"/>
+            <Setter Property="FontWeight"       Value="SemiBold"/>
+            <Setter Property="Foreground"       Value="#555"/>
+            <Setter Property="Margin"           Value="0,0,0,8"/>
+            <Setter Property="TextTransform"    Value="Uppercase"/>
+        </Style>
+
+        <!-- Label -->
+        <Style x:Key="Label" TargetType="TextBlock">
+            <Setter Property="FontSize"     Value="13"/>
+            <Setter Property="Foreground"   Value="#444"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="Width"        Value="130"/>
+        </Style>
+
+        <!-- Path textbox -->
+        <Style x:Key="PathBox" TargetType="TextBox">
+            <Setter Property="FontSize"     Value="12"/>
+            <Setter Property="Foreground"   Value="#666"/>
+            <Setter Property="Background"   Value="Transparent"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="IsReadOnly"   Value="True"/>
+            <Setter Property="TextWrapping" Value="NoWrap"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="ToolTip"      Value="{Binding RelativeSource={RelativeSource Self}, Path=Text}"/>
+        </Style>
+
+        <!-- Pick button -->
+        <Style x:Key="PickBtn" TargetType="Button">
+            <Setter Property="Padding"      Value="10,4"/>
+            <Setter Property="FontSize"     Value="12"/>
+            <Setter Property="Cursor"       Value="Hand"/>
+            <Setter Property="Background"   Value="#E8EEFF"/>
+            <Setter Property="Foreground"   Value="#3355BB"/>
+            <Setter Property="BorderBrush"  Value="#AABBEE"/>
+            <Setter Property="BorderThickness" Value="1"/>
+        </Style>
+
+        <!-- Clear button -->
+        <Style x:Key="ClearBtn" TargetType="Button">
+            <Setter Property="Padding"      Value="6,4"/>
+            <Setter Property="FontSize"     Value="11"/>
+            <Setter Property="Cursor"       Value="Hand"/>
+            <Setter Property="Background"   Value="Transparent"/>
+            <Setter Property="Foreground"   Value="#AA4444"/>
+            <Setter Property="BorderBrush"  Value="#DDAAAA"/>
+            <Setter Property="BorderThickness" Value="1"/>
+        </Style>
+    </Window.Resources>
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <StackPanel Grid.Row="0" Margin="0,0,0,16">
+            <TextBlock Text="WallpaperEngine" FontSize="22" FontWeight="Bold" Foreground="#3355BB"/>
+            <TextBlock x:Name="VersionLabel" FontSize="11" Foreground="#888" Margin="0,2,0,0"/>
+        </StackPanel>
+
+        <!-- GIF Slots -->
+        <Border Grid.Row="1" Style="{StaticResource Card}">
+            <StackPanel>
+                <TextBlock Text="GIF Animations" Style="{StaticResource SectionHeader}"/>
+
+                <!-- Base wallpaper -->
+                <Grid Margin="0,0,0,8">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Grid.Column="0" Text="🖼 Base wallpaper" Style="{StaticResource Label}"/>
+                    <TextBox   Grid.Column="1" x:Name="BaseGifPath" Style="{StaticResource PathBox}" Text="(not set)"/>
+                    <Button    Grid.Column="2" Style="{StaticResource PickBtn}" Content="Browse..." Click="OnPickBase" Margin="6,0,4,0"/>
+                    <Button    Grid.Column="3" Style="{StaticResource ClearBtn}" Content="✕" Click="OnClearBase"/>
+                </Grid>
+
+                <!-- Click animation -->
+                <Grid Margin="0,0,0,8">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Grid.Column="0" Text="🖱 Click animation" Style="{StaticResource Label}"/>
+                    <TextBox   Grid.Column="1" x:Name="ClickGifPath" Style="{StaticResource PathBox}" Text="(not set)"/>
+                    <Button    Grid.Column="2" Style="{StaticResource PickBtn}" Content="Browse..." Click="OnPickClick" Margin="6,0,4,0"/>
+                    <Button    Grid.Column="3" Style="{StaticResource ClearBtn}" Content="✕" Click="OnClearClick"/>
+                </Grid>
+
+                <!-- Drag animation -->
+                <Grid Margin="0,0,0,8">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Grid.Column="0" Text="↔ Drag animation" Style="{StaticResource Label}"/>
+                    <TextBox   Grid.Column="1" x:Name="DragGifPath" Style="{StaticResource PathBox}" Text="(not set)"/>
+                    <Button    Grid.Column="2" Style="{StaticResource PickBtn}" Content="Browse..." Click="OnPickDrag" Margin="6,0,4,0"/>
+                    <Button    Grid.Column="3" Style="{StaticResource ClearBtn}" Content="✕" Click="OnClearDrag"/>
+                </Grid>
+
+                <!-- Hotkey animation -->
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Grid.Column="0" Text="⌨ Hotkey animation" Style="{StaticResource Label}"/>
+                    <TextBox   Grid.Column="1" x:Name="HotkeyGifPath" Style="{StaticResource PathBox}" Text="(not set)"/>
+                    <Button    Grid.Column="2" Style="{StaticResource PickBtn}" Content="Browse..." Click="OnPickHotkey" Margin="6,0,4,0"/>
+                    <Button    Grid.Column="3" Style="{StaticResource ClearBtn}" Content="✕" Click="OnClearHotkey"/>
+                </Grid>
+            </StackPanel>
+        </Border>
+
+        <!-- Performance -->
+        <Border Grid.Row="2" Style="{StaticResource Card}">
+            <StackPanel>
+                <TextBlock Text="Performance" Style="{StaticResource SectionHeader}"/>
+
+                <Grid Margin="0,0,0,8">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="130"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="50"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Grid.Column="0" Text="Idle FPS" Style="{StaticResource Label}"/>
+                    <Slider Grid.Column="1" x:Name="IdleFpsSlider"
+                            Minimum="10" Maximum="60" Value="30"
+                            TickFrequency="10" IsSnapToTickEnabled="True"
+                            ValueChanged="OnIdleFpsChanged"/>
+                    <TextBlock Grid.Column="2" x:Name="IdleFpsLabel" Text="30"
+                               HorizontalAlignment="Right" VerticalAlignment="Center" FontSize="12"/>
+                </Grid>
+
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="130"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="50"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Grid.Column="0" Text="Active FPS" Style="{StaticResource Label}"/>
+                    <Slider Grid.Column="1" x:Name="ActiveFpsSlider"
+                            Minimum="30" Maximum="144" Value="60"
+                            TickFrequency="30" IsSnapToTickEnabled="True"
+                            ValueChanged="OnActiveFpsChanged"/>
+                    <TextBlock Grid.Column="2" x:Name="ActiveFpsLabel" Text="60"
+                               HorizontalAlignment="Right" VerticalAlignment="Center" FontSize="12"/>
+                </Grid>
+            </StackPanel>
+        </Border>
+
+        <!-- Startup -->
+        <Border Grid.Row="3" Style="{StaticResource Card}">
+            <StackPanel>
+                <TextBlock Text="System" Style="{StaticResource SectionHeader}"/>
+                <CheckBox x:Name="StartupCheckBox"
+                          Content="Run at Windows startup"
+                          FontSize="13" Foreground="#444"
+                          Checked="OnStartupChecked"
+                          Unchecked="OnStartupUnchecked"/>
+                <TextBlock Text="Hotkey: Ctrl + Shift + W  →  trigger hotkey animation"
+                           FontSize="11" Foreground="#888" Margin="0,6,0,0"/>
+            </StackPanel>
+        </Border>
+
+        <!-- Status bar -->
+        <Border Grid.Row="5" Background="#EEF2FF" CornerRadius="6" Padding="12,8" Margin="0,8,0,0">
+            <DockPanel>
+                <Ellipse Width="8" Height="8" Fill="#44BB44" Margin="0,0,8,0" VerticalAlignment="Center"/>
+                <TextBlock x:Name="StatusLabel" Text="Engine running" FontSize="12" Foreground="#336633" VerticalAlignment="Center"/>
+            </DockPanel>
+        </Border>
+    </Grid>
+</Window>

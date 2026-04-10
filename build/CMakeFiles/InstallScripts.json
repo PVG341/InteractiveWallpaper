@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/This PC/Documents/Projects/ChibiAnimator/build/cmake_install.cmake",
+		"D:/This PC/Documents/Projects/ChibiAnimator/build/core/cmake_install.cmake",
+		"D:/This PC/Documents/Projects/ChibiAnimator/build/tools/workerw_test/cmake_install.cmake",
+		"D:/This PC/Documents/Projects/ChibiAnimator/build/tools/gifrenderer_test/cmake_install.cmake",
+		"D:/This PC/Documents/Projects/ChibiAnimator/build/tools/inputhook_test/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

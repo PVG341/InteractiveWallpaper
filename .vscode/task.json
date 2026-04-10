@@ -1,0 +1,106 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "CMake: Configure",
+            "type": "shell",
+            "command": "cmake",
+            "args": ["-S","${workspaceFolder}","-B","${workspaceFolder}/build","-G","Visual Studio 17 2022","-A","x64","-DCMAKE_BUILD_TYPE=Debug"],
+            "group": "build",
+            "presentation": {"reveal":"always","panel":"dedicated"},
+            "problemMatcher": []
+        },
+        {
+            "label": "CMake: Build DLL",
+            "type": "shell",
+            "command": "cmake",
+            "args": ["--build","${workspaceFolder}/build","--config","Debug","--target","WallpaperCore","--parallel"],
+            "group": "build",
+            "dependsOn": "CMake: Configure",
+            "presentation": {"reveal":"always","panel":"dedicated"},
+            "problemMatcher": "$msCompile"
+        },
+        {
+            "label": "CMake: Build WorkerWTest",
+            "type": "shell",
+            "command": "cmake",
+            "args": ["--build","${workspaceFolder}/build","--config","Debug","--target","WorkerWTest","--parallel"],
+            "group": "build",
+            "dependsOn": "CMake: Configure",
+            "presentation": {"reveal":"always","panel":"dedicated"},
+            "problemMatcher": "$msCompile"
+        },
+        {
+            "label": "CMake: Build GifRendererTest",
+            "type": "shell",
+            "command": "cmake",
+            "args": ["--build","${workspaceFolder}/build","--config","Debug","--target","GifRendererTest","--parallel"],
+            "group": "build",
+            "dependsOn": "CMake: Configure",
+            "presentation": {"reveal":"always","panel":"dedicated"},
+            "problemMatcher": "$msCompile"
+        },
+        {
+            "label": "Test: Phase 2 WorkerW",
+            "type": "shell",
+            "command": "${workspaceFolder}/shell/bin/Debug/WorkerWTest.exe",
+            "dependsOn": "CMake: Build WorkerWTest",
+            "group": "test",
+            "presentation": {"reveal":"always","panel":"dedicated","focus":true},
+            "problemMatcher": []
+        },
+        {
+            "label": "Test: Phase 3 GifRenderer (no GIF)",
+            "type": "shell",
+            "command": "${workspaceFolder}/shell/bin/Debug/GifRendererTest.exe",
+            "dependsOn": "CMake: Build GifRendererTest",
+            "group": "test",
+            "presentation": {"reveal":"always","panel":"dedicated","focus":true},
+            "problemMatcher": []
+        },
+        {
+            "label": "Test: Phase 3 GifRenderer (with GIF)",
+            "type": "shell",
+            "command": "${workspaceFolder}/shell/bin/Debug/GifRendererTest.exe",
+            "args": ["${input:gifPath}"],
+            "dependsOn": "CMake: Build GifRendererTest",
+            "group": "test",
+            "presentation": {"reveal":"always","panel":"dedicated","focus":true},
+            "problemMatcher": []
+        },
+        {
+            "label": "dotnet: Build Shell",
+            "type": "shell",
+            "command": "dotnet",
+            "args": ["build","${workspaceFolder}/shell/WallpaperShell.csproj","--configuration","Debug","--arch","x64"],
+            "group": "build",
+            "dependsOn": "CMake: Build DLL",
+            "presentation": {"reveal":"always","panel":"dedicated"},
+            "problemMatcher": "$msCompile"
+        },
+        {
+            "label": "Build All",
+            "dependsOn": ["CMake: Build DLL","dotnet: Build Shell"],
+            "dependsOrder": "sequence",
+            "group": {"kind":"build","isDefault":true},
+            "problemMatcher": []
+        },
+        {
+            "label": "Clean All",
+            "type": "shell",
+            "command": "Remove-Item",
+            "args": ["-Recurse","-Force","${workspaceFolder}/build"],
+            "options": {"shell":{"executable":"powershell"}},
+            "group": "build",
+            "problemMatcher": []
+        }
+    ],
+    "inputs": [
+        {
+            "id": "gifPath",
+            "type": "promptString",
+            "description": "Full path to GIF file",
+            "default": "C:\\Users\\HP\\Downloads\\test.gif"
+        }
+    ]
+}
