@@ -182,6 +182,10 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
       <Project>{8509DA8C-70D2-3533-87AC-BD1167EC1521}</Project>
       <Name>InputHookTest</Name>
     </ProjectReference>
+    <ProjectReference Include="D:\This PC\Documents\Projects\ChibiAnimator\build\core\WallpaperCore.vcxproj">
+      <Project>{C50B6756-A542-3114-AF8C-C6ADA49C9FE3}</Project>
+      <Name>WallpaperCore</Name>
+    </ProjectReference>
     <ProjectReference Include="D:\This PC\Documents\Projects\ChibiAnimator\build\tools\workerw_test\WorkerWTest.vcxproj">
       <Project>{D976A7FB-2196-3680-932C-50B570B54532}</Project>
       <Name>WorkerWTest</Name>

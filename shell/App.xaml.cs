@@ -191,13 +191,16 @@ namespace WallpaperShell
 
         private static string? PickGif(string title)
         {
-            using var dlg = new OpenFileDialog
+            // using var dlg = new OpenFileDialog
+            var dlg = new Microsoft.Win32.OpenFileDialog
             {
                 Title  = $"Chọn GIF — {title}",
                 Filter = "GIF files|*.gif|All image files|*.gif;*.png;*.jpg|All files|*.*",
             };
-            return dlg.ShowDialog() == System.Windows.Forms.DialogResult.OK
-                   ? dlg.FileName : null;
+            // return dlg.ShowDialog() == System.Windows.Forms.DialogResult.OK
+            //        ? dlg.FileName : null;
+
+            return dlg.ShowDialog() == true ? dlg.FileName : null;
         }
 
         // ── Startup Registry ───────────────────────────────────────────────────

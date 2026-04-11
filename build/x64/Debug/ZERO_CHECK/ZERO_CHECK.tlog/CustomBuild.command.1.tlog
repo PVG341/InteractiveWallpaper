@@ -1,0 +1,10 @@
+^D:\THIS PC\DOCUMENTS\PROJECTS\CHIBIANIMATOR\BUILD\CMAKEFILES\25716493A9EE4CEEC83C1BBFA9C33237\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SD:/This PC/Documents/Projects/ChibiAnimator" "-BD:/This PC/Documents/Projects/ChibiAnimator/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "D:/This PC/Documents/Projects/ChibiAnimator/build/WallpaperEngine.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

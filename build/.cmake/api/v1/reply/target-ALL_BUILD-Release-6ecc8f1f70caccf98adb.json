@@ -22,13 +22,16 @@
 	"dependencies" : 
 	[
 		{
-			"id" : "WorkerWTest::@fecbe683f922f4aea7b4"
+			"id" : "WallpaperCore::@57760688d1f824db5d9c"
 		},
 		{
 			"id" : "GifRendererTest::@108b5143b99148ee967c"
 		},
 		{
 			"id" : "InputHookTest::@dfa437e48038d8f05e6b"
+		},
+		{
+			"id" : "WorkerWTest::@fecbe683f922f4aea7b4"
 		},
 		{
 			"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df"
@@ -40,13 +43,16 @@
 	"orderDependencies" : 
 	[
 		{
-			"id" : "WorkerWTest::@fecbe683f922f4aea7b4"
+			"id" : "WallpaperCore::@57760688d1f824db5d9c"
 		},
 		{
 			"id" : "GifRendererTest::@108b5143b99148ee967c"
 		},
 		{
 			"id" : "InputHookTest::@dfa437e48038d8f05e6b"
+		},
+		{
+			"id" : "WorkerWTest::@fecbe683f922f4aea7b4"
 		}
 	],
 	"paths" : 

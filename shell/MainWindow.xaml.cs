@@ -145,7 +145,8 @@ namespace WallpaperShell
             if (_suppressEvents || IdleFpsLabel == null) return;
             int fps = (int)e.NewValue;
             IdleFpsLabel.Text = fps.ToString();
-            App.Engine.ApplySettings(Settings with { IdleFPS = fps });
+            // App.Engine.ApplySettings(Settings with { IdleFPS = fps });
+            App.Engine.ApplySettings(Settings);
             Settings.IdleFPS = fps;
             Settings.Save();
         }
@@ -156,7 +157,8 @@ namespace WallpaperShell
             if (_suppressEvents || ActiveFpsLabel == null) return;
             int fps = (int)e.NewValue;
             ActiveFpsLabel.Text = fps.ToString();
-            App.Engine.ApplySettings(Settings with { ActiveFPS = fps });
+            // App.Engine.ApplySettings(Settings with { ActiveFPS = fps });
+            App.Engine.ApplySettings(Settings);
             Settings.ActiveFPS = fps;
             Settings.Save();
         }
@@ -198,7 +200,8 @@ namespace WallpaperShell
 
         private static string? PickGif(string title)
         {
-            var dlg = new OpenFileDialog
+            // var dlg = new OpenFileDialog
+            var dlg = new Microsoft.Win32.OpenFileDialog
             {
                 Title  = $"Chọn GIF — {title}",
                 Filter = "GIF files|*.gif|All image files|*.gif;*.png|All files|*.*",

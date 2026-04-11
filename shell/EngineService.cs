@@ -187,7 +187,8 @@ namespace WallpaperShell
         private void EngineCallback(int eventType, int x, int y)
         {
             // Dispatch về UI thread trước khi fire event
-            Application.Current?.Dispatcher.BeginInvoke(() =>
+            // Application.Current?.Dispatcher.BeginInvoke(() =>
+            System.Windows.Application.Current?.Dispatcher.BeginInvoke(() =>
             {
                 OnEngineEvent?.Invoke((WallpaperEventType)eventType, x, y);
             });

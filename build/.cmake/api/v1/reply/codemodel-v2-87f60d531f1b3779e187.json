@@ -24,7 +24,7 @@
 					"targetIndexes" : 
 					[
 						0,
-						4
+						5
 					]
 				},
 				{
@@ -36,7 +36,11 @@
 					},
 					"parentIndex" : 0,
 					"projectIndex" : 0,
-					"source" : "core"
+					"source" : "core",
+					"targetIndexes" : 
+					[
+						3
+					]
 				},
 				{
 					"build" : "tools/workerw_test",
@@ -50,7 +54,7 @@
 					"source" : "tools/workerw_test",
 					"targetIndexes" : 
 					[
-						3
+						4
 					]
 				},
 				{
@@ -103,7 +107,8 @@
 						1,
 						2,
 						3,
-						4
+						4,
+						5
 					]
 				}
 			],
@@ -112,7 +117,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-ALL_BUILD-Debug-d3857719b054beeb15a2.json",
+					"jsonFile" : "target-ALL_BUILD-Debug-6ecc8f1f70caccf98adb.json",
 					"name" : "ALL_BUILD",
 					"projectIndex" : 0
 				},
@@ -128,6 +133,13 @@
 					"id" : "InputHookTest::@dfa437e48038d8f05e6b",
 					"jsonFile" : "target-InputHookTest-Debug-3ba8b75945143acf7082.json",
 					"name" : "InputHookTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "WallpaperCore::@57760688d1f824db5d9c",
+					"jsonFile" : "target-WallpaperCore-Debug-ad7afb7b25ff2512faac.json",
+					"name" : "WallpaperCore",
 					"projectIndex" : 0
 				},
 				{
@@ -169,7 +181,7 @@
 					"targetIndexes" : 
 					[
 						0,
-						4
+						5
 					]
 				},
 				{
@@ -181,7 +193,11 @@
 					},
 					"parentIndex" : 0,
 					"projectIndex" : 0,
-					"source" : "core"
+					"source" : "core",
+					"targetIndexes" : 
+					[
+						3
+					]
 				},
 				{
 					"build" : "tools/workerw_test",
@@ -195,7 +211,7 @@
 					"source" : "tools/workerw_test",
 					"targetIndexes" : 
 					[
-						3
+						4
 					]
 				},
 				{
@@ -248,7 +264,8 @@
 						1,
 						2,
 						3,
-						4
+						4,
+						5
 					]
 				}
 			],
@@ -257,7 +274,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-ALL_BUILD-Release-d3857719b054beeb15a2.json",
+					"jsonFile" : "target-ALL_BUILD-Release-6ecc8f1f70caccf98adb.json",
 					"name" : "ALL_BUILD",
 					"projectIndex" : 0
 				},
@@ -273,6 +290,13 @@
 					"id" : "InputHookTest::@dfa437e48038d8f05e6b",
 					"jsonFile" : "target-InputHookTest-Release-f7690359a62605fc21cd.json",
 					"name" : "InputHookTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "WallpaperCore::@57760688d1f824db5d9c",
+					"jsonFile" : "target-WallpaperCore-Release-5e35277205b220d2c5be.json",
+					"name" : "WallpaperCore",
 					"projectIndex" : 0
 				},
 				{
@@ -314,7 +338,7 @@
 					"targetIndexes" : 
 					[
 						0,
-						4
+						5
 					]
 				},
 				{
@@ -326,7 +350,11 @@
 					},
 					"parentIndex" : 0,
 					"projectIndex" : 0,
-					"source" : "core"
+					"source" : "core",
+					"targetIndexes" : 
+					[
+						3
+					]
 				},
 				{
 					"build" : "tools/workerw_test",
@@ -340,7 +368,7 @@
 					"source" : "tools/workerw_test",
 					"targetIndexes" : 
 					[
-						3
+						4
 					]
 				},
 				{
@@ -393,7 +421,8 @@
 						1,
 						2,
 						3,
-						4
+						4,
+						5
 					]
 				}
 			],
@@ -402,7 +431,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-ALL_BUILD-MinSizeRel-d3857719b054beeb15a2.json",
+					"jsonFile" : "target-ALL_BUILD-MinSizeRel-6ecc8f1f70caccf98adb.json",
 					"name" : "ALL_BUILD",
 					"projectIndex" : 0
 				},
@@ -418,6 +447,13 @@
 					"id" : "InputHookTest::@dfa437e48038d8f05e6b",
 					"jsonFile" : "target-InputHookTest-MinSizeRel-3c60a281bbbe3fe2b156.json",
 					"name" : "InputHookTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "WallpaperCore::@57760688d1f824db5d9c",
+					"jsonFile" : "target-WallpaperCore-MinSizeRel-42c02fd5c188d56cf80c.json",
+					"name" : "WallpaperCore",
 					"projectIndex" : 0
 				},
 				{
@@ -459,7 +495,7 @@
 					"targetIndexes" : 
 					[
 						0,
-						4
+						5
 					]
 				},
 				{
@@ -471,7 +507,11 @@
 					},
 					"parentIndex" : 0,
 					"projectIndex" : 0,
-					"source" : "core"
+					"source" : "core",
+					"targetIndexes" : 
+					[
+						3
+					]
 				},
 				{
 					"build" : "tools/workerw_test",
@@ -485,7 +525,7 @@
 					"source" : "tools/workerw_test",
 					"targetIndexes" : 
 					[
-						3
+						4
 					]
 				},
 				{
@@ -538,7 +578,8 @@
 						1,
 						2,
 						3,
-						4
+						4,
+						5
 					]
 				}
 			],
@@ -547,7 +588,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-ALL_BUILD-RelWithDebInfo-d3857719b054beeb15a2.json",
+					"jsonFile" : "target-ALL_BUILD-RelWithDebInfo-6ecc8f1f70caccf98adb.json",
 					"name" : "ALL_BUILD",
 					"projectIndex" : 0
 				},
@@ -563,6 +604,13 @@
 					"id" : "InputHookTest::@dfa437e48038d8f05e6b",
 					"jsonFile" : "target-InputHookTest-RelWithDebInfo-3835010cd19f120b4563.json",
 					"name" : "InputHookTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "WallpaperCore::@57760688d1f824db5d9c",
+					"jsonFile" : "target-WallpaperCore-RelWithDebInfo-474dc7c534a710931901.json",
+					"name" : "WallpaperCore",
 					"projectIndex" : 0
 				},
 				{
