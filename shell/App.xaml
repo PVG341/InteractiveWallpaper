@@ -1,0 +1,11 @@
+<Application x:Class="WallpaperShell.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             ShutdownMode="OnExplicitShutdown">
+    <!--
+        ShutdownMode=OnExplicitShutdown:
+        App không tắt khi đóng MainWindow — engine vẫn chạy ở background.
+        Chỉ tắt khi user chọn Exit từ tray menu hoặc gọi Application.Shutdown().
+    -->
+    <Application.Resources />
+</Application>
